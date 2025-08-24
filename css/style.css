@@ -1,0 +1,317 @@
+*{
+    margin:0 auto;
+    box-sizing: border-box;
+    font-family: DM Sans;
+}
+
+body{
+    background-color: #F5F5F5;
+}
+
+.container{
+    display: grid;
+    margin:50px auto;
+    width:65%;
+    grid-template-areas: 
+        'uno uno uno uno due due due due due due due due tre tre tre tre'
+        'uno uno uno uno due due due due due due due due tre tre tre tre'
+        'uno uno uno uno due due due due due due due due tre tre tre tre'
+        'uno uno uno uno due due due due due due due due tre tre tre tre'
+        'uno uno uno uno due due due due due due due due tre tre tre tre'
+        'uno uno uno uno due due due due due due due due tre tre tre tre'
+        'uno uno uno uno cinque cinque cinque cinque sei sei sei sei tre tre tre tre'
+        'uno uno uno uno cinque cinque cinque cinque sei sei sei sei tre tre tre tre'
+        'quattro quattro quattro quattro cinque cinque cinque cinque sei sei sei sei tre tre tre tre'
+        'quattro quattro quattro quattro cinque cinque cinque cinque sei sei sei sei tre tre tre tre'
+        'quattro quattro quattro quattro cinque cinque cinque cinque sei sei sei sei tre tre tre tre'
+        'quattro quattro quattro quattro sette sette sette sette otto otto otto otto otto otto otto otto'
+        'quattro quattro quattro quattro sette sette sette sette otto otto otto otto otto otto otto otto'
+        'quattro quattro quattro quattro sette sette sette sette otto otto otto otto otto otto otto otto'
+        'quattro quattro quattro quattro sette sette sette sette otto otto otto otto otto otto otto otto'
+        'quattro quattro quattro quattro sette sette sette sette otto otto otto otto otto otto otto otto';
+    gap:20px;
+}
+
+.item{
+    border-radius: 10px 10px;
+    line-height:0.8em;
+    width:100%;
+}
+
+.item1{
+    grid-area:uno;
+    background-color: #FAEEE2;
+    font-size:2em;
+    padding-top:60px;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+.item1 em{
+    color:#9271E1;
+}
+
+.item1 .immagine{
+    margin-top:50px;
+}
+
+.item img{
+    max-width:100%;
+}
+
+.item2{
+    grid-area:due;
+    background-color: #7651DC;
+    text-align:center;
+    color:white;
+    font-size:3em;
+}
+
+.item2 span{
+    color:#FCC868;
+}
+
+.item2 p:first-of-type{
+    margin-top:45px;
+}
+
+.item2 .immagine{
+    width:35%;
+    margin-top:10px;
+}
+
+.item2 p:last-of-type{
+    font-size:0.3em;
+    line-height:15px;
+    margin-bottom:20px;
+}
+
+.item3{
+    grid-area:tre;
+    background-color: #DCD1FC;
+    padding-left:20px;
+    padding-top:35px;
+}
+
+.item3 p:first-of-type{
+    font-size:1.5rem;
+    line-height:1.5rem;
+    margin-bottom:15px;
+}
+
+.item3 .immagine{
+    width:100%;
+    overflow: hidden;
+}
+
+.item3 img{
+    max-width:160%; 
+    object-fit: cover;
+}
+
+.item3 p:last-of-type{
+    font-size:0.8rem;
+    margin-top:20px;
+    margin-right:20px;
+}
+
+.item4{
+    grid-area:quattro;
+    background-color: #FFCC69;
+    padding-left: 15px;
+    padding-right:8px;
+}
+
+.item4 p{
+    font-size: 2rem;
+    margin-top:15px;
+    margin-bottom:30px;
+    line-height:1.7rem;
+}
+
+.item4 .immagine{
+    margin-bottom:15px;
+}
+
+.item5{
+    grid-area:cinque;
+    background-color: #FDFDFD;
+    padding-top:20px;
+    padding-left:15px;
+    max-height:200px;
+}
+
+.item5 .immagine{
+    width:100%;
+    overflow: hidden;
+    height:50px;
+}
+
+.item5 img{
+    max-width:137%; 
+    object-fit: cover;
+}
+
+.item5 p{
+    margin-top:15px;
+    font-size:1.5rem;
+    line-height:1.5rem;
+    margin-right:15px;
+    margin-bottom:15px;
+}
+
+.item6{
+    grid-area:sei;
+    background-color: #FFCC69;
+    padding-top:15px;
+    padding-left:15px;
+    padding-right:15px;
+    max-height:200px;
+}
+
+.item6 .immagine{
+    overflow: hidden;
+    height:79px;
+}
+
+.item6 img{
+    max-height:180%;
+    object-fit: cover;
+}
+
+.item6 p{
+    font-size:1.5rem;
+    line-height:1.5rem;
+    margin-right:15px;
+    margin-bottom:10px;
+}
+
+.item7{
+    grid-area:sette;
+    background-color: #FDFDFD;
+    padding-left:15px;
+    padding-top:15px;
+}
+
+.item7 span{
+    font-size:3rem;
+    display:block;
+    margin-top:15px;
+    margin-bottom:25px;
+}
+
+.item7 p{
+    font-size:0.8rem;
+    margin-top:15px;
+    margin-bottom:30px;
+}
+
+.item7 .immagine{
+    margin-right:50px;
+}
+
+.item8{
+    grid-area:otto;
+    background-color: #7651DC;
+    display:flex;
+    align-items:center;
+}
+
+.item8 .immagine{
+    margin-left:20px;
+    margin-top:15px;
+    margin-bottom:15px;
+    width:50%;
+}
+
+.item8 p{
+    width:50%;
+    margin-left:10px;
+    color:white;
+    font-size:1.8rem;
+    line-height:1.6rem;
+}
+
+@media screen and (max-width:375px){
+    
+    .container{
+        margin:20px auto;
+        width:90%;
+        grid-template-areas:
+            'due'
+            'cinque'
+            'sei'
+            'tre'
+            'otto'
+            'sette'
+            'uno'
+            'quattro';
+    }
+
+    .item5 img{
+        max-width:100%;
+    }
+
+    .item6 .immagine{
+        height:127px;
+    }
+
+    .item6 img{
+        max-height:116%;
+    }
+
+    .item3{
+        padding:25px 20px;
+    }
+    
+    .item3 p:first-of-type{
+        font-size:1.4rem;
+    }
+
+    .item3 img{
+        max-width:100%; 
+    }
+
+    .item3 p:last-of-type{
+        font-size:1rem;
+        text-align:center;
+        line-height:1.2rem;
+    }
+    
+    .item8{
+        flex-direction: column;
+        margin:0 auto;
+        text-align:center;
+    }
+
+    .item8 .immagine, .item8 p{
+        width:70%;
+        margin:0 auto;
+    }
+
+    .item8 .immagine{
+        margin-top:20px;
+        margin-bottom:30px;
+    }
+
+    .item8 p{
+        margin-bottom:20px;
+    }
+
+    .item7 p{
+        font-size:1rem;
+        margin-bottom:20px;
+    }
+
+    .item7 .immagine{
+        margin-left:0;
+        margin-bottom:20px;
+        width:50%;
+    }
+
+    .item1{
+        padding-top:30px;
+        padding-bottom:25px;
+    }
+
+}
